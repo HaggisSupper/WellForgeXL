@@ -46,7 +46,7 @@ pub fn solve(grid: &[Element], wob:f64, angle:f64, rho:f64, pivot:f64)->Result<S
         }
     }
     let free_factor=stiffness.clone().cholesky().ok_or("unstable stiffness")?;
-    if free_factor.bend_y().diagonal().iter().any(|offset|offset*offset<=pivot){return Err("weak stiffness pivot")}
+    if free_factor.l().diagonal().iter().any(|offset|offset*offset<=pivot){return Err("weak stiffness pivot")}
     let free=free_factor.solve(&forces);
     let active=grid.iter().enumerate().any(|(i,elem)|(free[(2*i,0)]-elem[10]).hypot(free[(2*i,1)]-elem[11])>elem[9]+1e-12);
     let mut projected=DMatrix::<f64>::zeros(size,2);

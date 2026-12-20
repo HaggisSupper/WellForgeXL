@@ -1,0 +1,2007 @@
+{
+  "rows": [
+    [
+      "WellForgeXL    /    BHA v12     •     Sweep Codex                                         12/20/2026"
+    ],
+    [
+      "HOLD    |    v11.1 remains the calculation source. Keep both meshes and all case sheets."
+    ],
+    [
+      "Reference",
+      "Synthetic 200 ft assembly. Three loads × eight rotations. The live formulas below follow Excel. The independent check is a dated snapshot."
+    ],
+    [
+      "Independent check",
+      "JavaScript reassembly from exported geometry. All 24 cases matched at 1E−6 absolute per field. Maximum nodal reaction difference 7.91E−9 lbf."
+    ],
+    [
+      "Rust EXE",
+      "Hosted Windows EXE passed 24/24 and 10,536 checks on the synthetic fixture. Run 50696189974, Windows job 156434397547. Local VBA acceptance is separate."
+    ],
+    [
+      "VBA bridge",
+      "The Windows installer runs the VBA bridge on a separate XLSM copy. Require acceptance.json and a successful reopen before accepting the copy."
+    ],
+    [
+      "Release rule",
+      "Require 24 matching cases, stable references, Windows integration, rollback tests and engineering review. No automatic deletion."
+    ],
+    [
+      "01    /    Live Excel baseline    •    displacement in inches, curvature in degrees per 100 ft"
+    ],
+    [
+      "Case",
+      "WOB (klbf)",
+      "Toolface °",
+      "Arc X (in)",
+      "Arc Y (in)",
+      "Gap (in)",
+      "DLS",
+      "Excel status"
+    ],
+    [
+      "A TF 000",
+      "='DAT Rose'!B13",
+      "='DAT Rose'!C13",
+      "='A TF 000'!B9",
+      "='A TF 000'!C9",
+      "='A TF 000'!C6",
+      "='DAT Rose'!D13",
+      "='A TF 000'!B3"
+    ],
+    [
+      "A TF 045",
+      "='DAT Rose'!B14",
+      "='DAT Rose'!C14",
+      "='A TF 045'!B9",
+      "='A TF 045'!C9",
+      "='A TF 045'!C6",
+      "='DAT Rose'!D14",
+      "='A TF 045'!B3"
+    ],
+    [
+      "A TF 090",
+      "='DAT Rose'!B15",
+      "='DAT Rose'!C15",
+      "='A TF 090'!B9",
+      "='A TF 090'!C9",
+      "='A TF 090'!C6",
+      "='DAT Rose'!D15",
+      "='A TF 090'!B3"
+    ],
+    [
+      "A TF 135",
+      "='DAT Rose'!B16",
+      "='DAT Rose'!C16",
+      "='A TF 135'!B9",
+      "='A TF 135'!C9",
+      "='A TF 135'!C6",
+      "='DAT Rose'!D16",
+      "='A TF 135'!B3"
+    ],
+    [
+      "A TF 180",
+      "='DAT Rose'!B17",
+      "='DAT Rose'!C17",
+      "='A TF 180'!B9",
+      "='A TF 180'!C9",
+      "='A TF 180'!C6",
+      "='DAT Rose'!D17",
+      "='A TF 180'!B3"
+    ],
+    [
+      "A TF 225",
+      "='DAT Rose'!B18",
+      "='DAT Rose'!C18",
+      "='A TF 225'!B9",
+      "='A TF 225'!C9",
+      "='A TF 225'!C6",
+      "='DAT Rose'!D18",
+      "='A TF 225'!B3"
+    ],
+    [
+      "A TF 270",
+      "='DAT Rose'!B19",
+      "='DAT Rose'!C19",
+      "='A TF 270'!B9",
+      "='A TF 270'!C9",
+      "='A TF 270'!C6",
+      "='DAT Rose'!D19",
+      "='A TF 270'!B3"
+    ],
+    [
+      "A TF 315",
+      "='DAT Rose'!B20",
+      "='DAT Rose'!C20",
+      "='A TF 315'!B9",
+      "='A TF 315'!C9",
+      "='A TF 315'!C6",
+      "='DAT Rose'!D20",
+      "='A TF 315'!B3"
+    ],
+    [
+      "TF 000",
+      "='DAT Rose'!B21",
+      "='DAT Rose'!C21",
+      "='TF 000'!B9",
+      "='TF 000'!C9",
+      "='TF 000'!C6",
+      "='DAT Rose'!D21",
+      "='TF 000'!B3"
+    ],
+    [
+      "TF 045",
+      "='DAT Rose'!B22",
+      "='DAT Rose'!C22",
+      "='TF 045'!B9",
+      "='TF 045'!C9",
+      "='TF 045'!C6",
+      "='DAT Rose'!D22",
+      "='TF 045'!B3"
+    ],
+    [
+      "TF 090",
+      "='DAT Rose'!B23",
+      "='DAT Rose'!C23",
+      "='TF 090'!B9",
+      "='TF 090'!C9",
+      "='TF 090'!C6",
+      "='DAT Rose'!D23",
+      "='TF 090'!B3"
+    ],
+    [
+      "TF 135",
+      "='DAT Rose'!B24",
+      "='DAT Rose'!C24",
+      "='TF 135'!B9",
+      "='TF 135'!C9",
+      "='TF 135'!C6",
+      "='DAT Rose'!D24",
+      "='TF 135'!B3"
+    ],
+    [
+      "TF 180",
+      "='DAT Rose'!B25",
+      "='DAT Rose'!C25",
+      "='TF 180'!B9",
+      "='TF 180'!C9",
+      "='TF 180'!C6",
+      "='DAT Rose'!D25",
+      "='TF 180'!B3"
+    ],
+    [
+      "TF 225",
+      "='DAT Rose'!B26",
+      "='DAT Rose'!C26",
+      "='TF 225'!B9",
+      "='TF 225'!C9",
+      "='TF 225'!C6",
+      "='DAT Rose'!D26",
+      "='TF 225'!B3"
+    ],
+    [
+      "TF 270",
+      "='DAT Rose'!B27",
+      "='DAT Rose'!C27",
+      "='TF 270'!B9",
+      "='TF 270'!C9",
+      "='TF 270'!C6",
+      "='DAT Rose'!D27",
+      "='TF 270'!B3"
+    ],
+    [
+      "TF 315",
+      "='DAT Rose'!B28",
+      "='DAT Rose'!C28",
+      "='TF 315'!B9",
+      "='TF 315'!C9",
+      "='TF 315'!C6",
+      "='DAT Rose'!D28",
+      "='TF 315'!B3"
+    ],
+    [
+      "C TF 000",
+      "='DAT Rose'!B29",
+      "='DAT Rose'!C29",
+      "='C TF 000'!B9",
+      "='C TF 000'!C9",
+      "='C TF 000'!C6",
+      "='DAT Rose'!D29",
+      "='C TF 000'!B3"
+    ],
+    [
+      "C TF 045",
+      "='DAT Rose'!B30",
+      "='DAT Rose'!C30",
+      "='C TF 045'!B9",
+      "='C TF 045'!C9",
+      "='C TF 045'!C6",
+      "='DAT Rose'!D30",
+      "='C TF 045'!B3"
+    ],
+    [
+      "C TF 090",
+      "='DAT Rose'!B31",
+      "='DAT Rose'!C31",
+      "='C TF 090'!B9",
+      "='C TF 090'!C9",
+      "='C TF 090'!C6",
+      "='DAT Rose'!D31",
+      "='C TF 090'!B3"
+    ],
+    [
+      "C TF 135",
+      "='DAT Rose'!B32",
+      "='DAT Rose'!C32",
+      "='C TF 135'!B9",
+      "='C TF 135'!C9",
+      "='C TF 135'!C6",
+      "='DAT Rose'!D32",
+      "='C TF 135'!B3"
+    ],
+    [
+      "C TF 180",
+      "='DAT Rose'!B33",
+      "='DAT Rose'!C33",
+      "='C TF 180'!B9",
+      "='C TF 180'!C9",
+      "='C TF 180'!C6",
+      "='DAT Rose'!D33",
+      "='C TF 180'!B3"
+    ],
+    [
+      "C TF 225",
+      "='DAT Rose'!B34",
+      "='DAT Rose'!C34",
+      "='C TF 225'!B9",
+      "='C TF 225'!C9",
+      "='C TF 225'!C6",
+      "='DAT Rose'!D34",
+      "='C TF 225'!B3"
+    ],
+    [
+      "C TF 270",
+      "='DAT Rose'!B35",
+      "='DAT Rose'!C35",
+      "='C TF 270'!B9",
+      "='C TF 270'!C9",
+      "='C TF 270'!C6",
+      "='DAT Rose'!D35",
+      "='C TF 270'!B3"
+    ],
+    [
+      "C TF 315",
+      "='DAT Rose'!B36",
+      "='DAT Rose'!C36",
+      "='C TF 315'!B9",
+      "='C TF 315'!C9",
+      "='C TF 315'!C6",
+      "='DAT Rose'!D36",
+      "='C TF 315'!B3"
+    ],
+    [
+      "02    /    Frozen cross-check    •    absolute differences from Excel on 12/20/2026    •    independent JavaScript"
+    ],
+    [
+      "Case",
+      "Mesh (in)",
+      "Angle °",
+      "Gap (in)",
+      "Force (lbf)",
+      "Arc (in)",
+      "DLS",
+      "Result"
+    ],
+    [
+      "A TF 000",
+      6.269024188654271e-11,
+      6.194697532713178e-15,
+      1.5903924498964633e-14,
+      2.216020422718401e-11,
+      2.6984491030557223e-12,
+      2.4948931809376518e-12,
+      "MATCH"
+    ],
+    [
+      "A TF 045",
+      6.244814734768234e-11,
+      1.378886987229988e-10,
+      1.6236998182615758e-14,
+      2.2300244983952666e-11,
+      2.716060015783839e-12,
+      2.1040946762695967e-12,
+      "MATCH"
+    ],
+    [
+      "A TF 090",
+      6.186171366828752e-11,
+      1.239655149365415e-10,
+      1.423858318576332e-14,
+      2.2940600807874745e-11,
+      2.70654332279463e-12,
+      3.7925218521195347e-13,
+      "MATCH"
+    ],
+    [
+      "A TF 135",
+      6.178140637969065e-11,
+      2.2256624451419404e-10,
+      1.1157761726273557e-14,
+      2.3988408481834256e-11,
+      2.6759844340418226e-12,
+      1.4219736499399005e-12,
+      "MATCH"
+    ],
+    [
+      "A TF 180",
+      6.218674186708739e-11,
+      2.1075829189504125e-10,
+      1.3822317314164667e-14,
+      2.489498190927364e-11,
+      2.6521909668453247e-12,
+      2.4575896873102465e-12,
+      "MATCH"
+    ],
+    [
+      "A TF 225",
+      6.195033375178127e-11,
+      6.169977723180509e-15,
+      1.5737418150325172e-14,
+      2.4602909987070376e-11,
+      2.6278909603938416e-12,
+      2.0969892489119957e-12,
+      "MATCH"
+    ],
+    [
+      "A TF 270",
+      6.175243996708879e-11,
+      2.1978946440626146e-15,
+      1.19903747846338e-14,
+      2.3789255287898214e-11,
+      2.628834649964773e-12,
+      6.021849685566849e-13,
+      "MATCH"
+    ],
+    [
+      "A TF 315",
+      6.197290944309763e-11,
+      3.9413768646370806e-10,
+      1.4072059896464914e-14,
+      2.2562986201624113e-11,
+      2.652249947443508e-12,
+      1.2709833185908792e-12,
+      "MATCH"
+    ],
+    [
+      "TF 000",
+      1.6513884357194364e-10,
+      3.356123304612546e-10,
+      2.114979266482249e-14,
+      3.728815173298372e-11,
+      1.51416032490026e-12,
+      7.220890552162018e-13,
+      "MATCH"
+    ],
+    [
+      "TF 045",
+      1.6444529071790726e-10,
+      4.711075279884014e-15,
+      2.1316258355880482e-14,
+      3.7436109767696735e-11,
+      1.4887431565302478e-12,
+      7.540634783254063e-13,
+      "MATCH"
+    ],
+    [
+      "TF 090",
+      1.642262020817853e-10,
+      1.4120635693712358e-10,
+      2.4646985027996365e-14,
+      3.53047729939604e-11,
+      1.5319967516802535e-12,
+      3.668176873361517e-13,
+      "MATCH"
+    ],
+    [
+      "TF 135",
+      1.6635317082180912e-10,
+      1.2354666291750083e-10,
+      2.1316258355880482e-14,
+      3.355207778277247e-11,
+      1.6087409182574675e-12,
+      3.863576125695545e-13,
+      "MATCH"
+    ],
+    [
+      "TF 180",
+      1.6788381795862506e-10,
+      1.1566758358408369e-10,
+      1.673663242501497e-14,
+      3.29976879154259e-11,
+      1.6628226573445204e-12,
+      9.476863738200336e-13,
+      "MATCH"
+    ],
+    [
+      "TF 225",
+      1.6732468188784821e-10,
+      2.3654922682095347e-10,
+      2.3980864765748428e-14,
+      3.308282814362684e-11,
+      1.6888573872719803e-12,
+      7.123190925995004e-13,
+      "MATCH"
+    ],
+    [
+      "TF 270",
+      1.6511718034517564e-10,
+      1.3127498957668515e-10,
+      2.181590615080685e-14,
+      3.4141349469773985e-11,
+      1.6780674072514046e-12,
+      2.220446049250313e-14,
+      "MATCH"
+    ],
+    [
+      "TF 315",
+      1.6401626931616953e-10,
+      3.040563881402669e-10,
+      2.1815923091465794e-14,
+      3.5946655374541336e-11,
+      1.6009658876381394e-12,
+      6.910028105266974e-13,
+      "MATCH"
+    ],
+    [
+      "C TF 000",
+      1.0146129422738959e-10,
+      4.2799144935566635e-10,
+      3.8052892474961346e-14,
+      6.229458615614192e-11,
+      4.679961279618894e-12,
+      9.471534667682135e-12,
+      "MATCH"
+    ],
+    [
+      "C TF 045",
+      1.0078597331708572e-10,
+      2.0316855012594837e-10,
+      4.03843523563447e-14,
+      6.153550932697094e-11,
+      4.666253494711725e-12,
+      8.117950756059145e-12,
+      "MATCH"
+    ],
+    [
+      "C TF 090",
+      1.0052357557466252e-10,
+      3.364828242424789e-10,
+      3.6637393693948056e-14,
+      5.952244946927365e-11,
+      4.7427478611083984e-12,
+      2.0516921495072893e-12,
+      "MATCH"
+    ],
+    [
+      "C TF 135",
+      1.0209033271535439e-10,
+      2.828669030778552e-10,
+      3.372303114925271e-14,
+      5.800620400675527e-11,
+      4.830129352040302e-12,
+      5.497824417943775e-12,
+      "MATCH"
+    ],
+    [
+      "C TF 180",
+      1.0312430770431646e-10,
+      3.907918203448213e-10,
+      2.8976790449530485e-14,
+      5.730267649273202e-11,
+      4.887500126837807e-12,
+      9.976908188491507e-12,
+      "MATCH"
+    ],
+    [
+      "C TF 225",
+      1.0275334055842578e-10,
+      1.3390463260778973e-10,
+      3.5638135373545e-14,
+      5.740023040212705e-11,
+      4.901745676022529e-12,
+      8.36664071357518e-12,
+      "MATCH"
+    ],
+    [
+      "C TF 270",
+      1.011727333855017e-10,
+      2.704000218178848e-15,
+      3.572139532412831e-14,
+      5.85280296450108e-11,
+      4.857905744337643e-12,
+      1.816324868286756e-12,
+      "MATCH"
+    ],
+    [
+      "C TF 315",
+      1.004150304573237e-10,
+      5.360729221637328e-15,
+      3.863579175014155e-14,
+      6.045783318420206e-11,
+      4.770156492028832e-12,
+      5.508482558980177e-12,
+      "MATCH"
+    ],
+    [
+      "03    /    Windows EXE comparison    •    last accepted run only    •    no release authority"
+    ],
+    [
+      "Case",
+      "WOB (klbf)",
+      "Rotation °",
+      "Arc X (in)",
+      "Arc Y (in)",
+      "Gap (in)",
+      "DLS",
+      "Live check"
+    ],
+    [
+      "A TF 000",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "=IF(COUNT(B62:G62)<>6,\"PENDING\",IF(AND(H10=\"CONVERGED\",ABS(B62-B10)<=1E-6,ABS(C62-'A TF 000'!B2)<=1E-6,MAX(ABS(D62-D10),ABS(E62-E10),ABS(F62-F10),ABS(G62-G10))<=1E-6),\"MATCH\",\"STALE\"))"
+    ],
+    [
+      "A TF 045",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "=IF(COUNT(B63:G63)<>6,\"PENDING\",IF(AND(H11=\"CONVERGED\",ABS(B63-B11)<=1E-6,ABS(C63-'A TF 045'!B2)<=1E-6,MAX(ABS(D63-D11),ABS(E63-E11),ABS(F63-F11),ABS(G63-G11))<=1E-6),\"MATCH\",\"STALE\"))"
+    ],
+    [
+      "A TF 090",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "=IF(COUNT(B64:G64)<>6,\"PENDING\",IF(AND(H12=\"CONVERGED\",ABS(B64-B12)<=1E-6,ABS(C64-'A TF 090'!B2)<=1E-6,MAX(ABS(D64-D12),ABS(E64-E12),ABS(F64-F12),ABS(G64-G12))<=1E-6),\"MATCH\",\"STALE\"))"
+    ],
+    [
+      "A TF 135",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "=IF(COUNT(B65:G65)<>6,\"PENDING\",IF(AND(H13=\"CONVERGED\",ABS(B65-B13)<=1E-6,ABS(C65-'A TF 135'!B2)<=1E-6,MAX(ABS(D65-D13),ABS(E65-E13),ABS(F65-F13),ABS(G65-G13))<=1E-6),\"MATCH\",\"STALE\"))"
+    ],
+    [
+      "A TF 180",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "=IF(COUNT(B66:G66)<>6,\"PENDING\",IF(AND(H14=\"CONVERGED\",ABS(B66-B14)<=1E-6,ABS(C66-'A TF 180'!B2)<=1E-6,MAX(ABS(D66-D14),ABS(E66-E14),ABS(F66-F14),ABS(G66-G14))<=1E-6),\"MATCH\",\"STALE\"))"
+    ],
+    [
+      "A TF 225",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "=IF(COUNT(B67:G67)<>6,\"PENDING\",IF(AND(H15=\"CONVERGED\",ABS(B67-B15)<=1E-6,ABS(C67-'A TF 225'!B2)<=1E-6,MAX(ABS(D67-D15),ABS(E67-E15),ABS(F67-F15),ABS(G67-G15))<=1E-6),\"MATCH\",\"STALE\"))"
+    ],
+    [
+      "A TF 270",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "=IF(COUNT(B68:G68)<>6,\"PENDING\",IF(AND(H16=\"CONVERGED\",ABS(B68-B16)<=1E-6,ABS(C68-'A TF 270'!B2)<=1E-6,MAX(ABS(D68-D16),ABS(E68-E16),ABS(F68-F16),ABS(G68-G16))<=1E-6),\"MATCH\",\"STALE\"))"
+    ],
+    [
+      "A TF 315",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "=IF(COUNT(B69:G69)<>6,\"PENDING\",IF(AND(H17=\"CONVERGED\",ABS(B69-B17)<=1E-6,ABS(C69-'A TF 315'!B2)<=1E-6,MAX(ABS(D69-D17),ABS(E69-E17),ABS(F69-F17),ABS(G69-G17))<=1E-6),\"MATCH\",\"STALE\"))"
+    ],
+    [
+      "TF 000",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "=IF(COUNT(B70:G70)<>6,\"PENDING\",IF(AND(H18=\"CONVERGED\",ABS(B70-B18)<=1E-6,ABS(C70-'TF 000'!B2)<=1E-6,MAX(ABS(D70-D18),ABS(E70-E18),ABS(F70-F18),ABS(G70-G18))<=1E-6),\"MATCH\",\"STALE\"))"
+    ],
+    [
+      "TF 045",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "=IF(COUNT(B71:G71)<>6,\"PENDING\",IF(AND(H19=\"CONVERGED\",ABS(B71-B19)<=1E-6,ABS(C71-'TF 045'!B2)<=1E-6,MAX(ABS(D71-D19),ABS(E71-E19),ABS(F71-F19),ABS(G71-G19))<=1E-6),\"MATCH\",\"STALE\"))"
+    ],
+    [
+      "TF 090",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "=IF(COUNT(B72:G72)<>6,\"PENDING\",IF(AND(H20=\"CONVERGED\",ABS(B72-B20)<=1E-6,ABS(C72-'TF 090'!B2)<=1E-6,MAX(ABS(D72-D20),ABS(E72-E20),ABS(F72-F20),ABS(G72-G20))<=1E-6),\"MATCH\",\"STALE\"))"
+    ],
+    [
+      "TF 135",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "=IF(COUNT(B73:G73)<>6,\"PENDING\",IF(AND(H21=\"CONVERGED\",ABS(B73-B21)<=1E-6,ABS(C73-'TF 135'!B2)<=1E-6,MAX(ABS(D73-D21),ABS(E73-E21),ABS(F73-F21),ABS(G73-G21))<=1E-6),\"MATCH\",\"STALE\"))"
+    ],
+    [
+      "TF 180",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "=IF(COUNT(B74:G74)<>6,\"PENDING\",IF(AND(H22=\"CONVERGED\",ABS(B74-B22)<=1E-6,ABS(C74-'TF 180'!B2)<=1E-6,MAX(ABS(D74-D22),ABS(E74-E22),ABS(F74-F22),ABS(G74-G22))<=1E-6),\"MATCH\",\"STALE\"))"
+    ],
+    [
+      "TF 225",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "=IF(COUNT(B75:G75)<>6,\"PENDING\",IF(AND(H23=\"CONVERGED\",ABS(B75-B23)<=1E-6,ABS(C75-'TF 225'!B2)<=1E-6,MAX(ABS(D75-D23),ABS(E75-E23),ABS(F75-F23),ABS(G75-G23))<=1E-6),\"MATCH\",\"STALE\"))"
+    ],
+    [
+      "TF 270",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "=IF(COUNT(B76:G76)<>6,\"PENDING\",IF(AND(H24=\"CONVERGED\",ABS(B76-B24)<=1E-6,ABS(C76-'TF 270'!B2)<=1E-6,MAX(ABS(D76-D24),ABS(E76-E24),ABS(F76-F24),ABS(G76-G24))<=1E-6),\"MATCH\",\"STALE\"))"
+    ],
+    [
+      "TF 315",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "=IF(COUNT(B77:G77)<>6,\"PENDING\",IF(AND(H25=\"CONVERGED\",ABS(B77-B25)<=1E-6,ABS(C77-'TF 315'!B2)<=1E-6,MAX(ABS(D77-D25),ABS(E77-E25),ABS(F77-F25),ABS(G77-G25))<=1E-6),\"MATCH\",\"STALE\"))"
+    ],
+    [
+      "C TF 000",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "=IF(COUNT(B78:G78)<>6,\"PENDING\",IF(AND(H26=\"CONVERGED\",ABS(B78-B26)<=1E-6,ABS(C78-'C TF 000'!B2)<=1E-6,MAX(ABS(D78-D26),ABS(E78-E26),ABS(F78-F26),ABS(G78-G26))<=1E-6),\"MATCH\",\"STALE\"))"
+    ],
+    [
+      "C TF 045",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "=IF(COUNT(B79:G79)<>6,\"PENDING\",IF(AND(H27=\"CONVERGED\",ABS(B79-B27)<=1E-6,ABS(C79-'C TF 045'!B2)<=1E-6,MAX(ABS(D79-D27),ABS(E79-E27),ABS(F79-F27),ABS(G79-G27))<=1E-6),\"MATCH\",\"STALE\"))"
+    ],
+    [
+      "C TF 090",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "=IF(COUNT(B80:G80)<>6,\"PENDING\",IF(AND(H28=\"CONVERGED\",ABS(B80-B28)<=1E-6,ABS(C80-'C TF 090'!B2)<=1E-6,MAX(ABS(D80-D28),ABS(E80-E28),ABS(F80-F28),ABS(G80-G28))<=1E-6),\"MATCH\",\"STALE\"))"
+    ],
+    [
+      "C TF 135",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "=IF(COUNT(B81:G81)<>6,\"PENDING\",IF(AND(H29=\"CONVERGED\",ABS(B81-B29)<=1E-6,ABS(C81-'C TF 135'!B2)<=1E-6,MAX(ABS(D81-D29),ABS(E81-E29),ABS(F81-F29),ABS(G81-G29))<=1E-6),\"MATCH\",\"STALE\"))"
+    ],
+    [
+      "C TF 180",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "=IF(COUNT(B82:G82)<>6,\"PENDING\",IF(AND(H30=\"CONVERGED\",ABS(B82-B30)<=1E-6,ABS(C82-'C TF 180'!B2)<=1E-6,MAX(ABS(D82-D30),ABS(E82-E30),ABS(F82-F30),ABS(G82-G30))<=1E-6),\"MATCH\",\"STALE\"))"
+    ],
+    [
+      "C TF 225",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "=IF(COUNT(B83:G83)<>6,\"PENDING\",IF(AND(H31=\"CONVERGED\",ABS(B83-B31)<=1E-6,ABS(C83-'C TF 225'!B2)<=1E-6,MAX(ABS(D83-D31),ABS(E83-E31),ABS(F83-F31),ABS(G83-G31))<=1E-6),\"MATCH\",\"STALE\"))"
+    ],
+    [
+      "C TF 270",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "=IF(COUNT(B84:G84)<>6,\"PENDING\",IF(AND(H32=\"CONVERGED\",ABS(B84-B32)<=1E-6,ABS(C84-'C TF 270'!B2)<=1E-6,MAX(ABS(D84-D32),ABS(E84-E32),ABS(F84-F32),ABS(G84-G32))<=1E-6),\"MATCH\",\"STALE\"))"
+    ],
+    [
+      "C TF 315",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      "=IF(COUNT(B85:G85)<>6,\"PENDING\",IF(AND(H33=\"CONVERGED\",ABS(B85-B33)<=1E-6,ABS(C85-'C TF 315'!B2)<=1E-6,MAX(ABS(D85-D33),ABS(E85-E33),ABS(F85-F33),ABS(G85-G33))<=1E-6),\"MATCH\",\"STALE\"))"
+    ],
+    [
+      "04    /    Implementation and acceptance"
+    ],
+    [
+      "Inputs",
+      "200 ft BHA • B4, H21, H22 specify B, A, C in klbf. B12:H17 define lengths, diameters, elastic modulus, bend, toolface and section ends."
+    ],
+    [
+      "Load controls",
+      "B5/E5 are transverse loads. H5 sets contact scale. B6 centers the bit when 1. E6 enables wet gravity. H6 sets the arc length in feet."
+    ],
+    [
+      "Baseline geometry",
+      "Long Survey • A5:D8 hold clamp-local MD, inclination, azimuth and following hole ID. E:O provide direction, dogleg, normal and integrated coordinates."
+    ],
+    [
+      "Mesh generation",
+      "Long grids split sections and survey intervals. D:E give axial ends and lengths. G:M give bore, OD, EI, rest curvature and loads. T limits displacement relative to AA:AB."
+    ],
+    [
+      "Stiffness",
+      "Clamped Euler–Bernoulli beam in two planes. Subtract WOB geometric stiffness. Rotate intrinsic curvature only. Retain fixed distributed loads."
+    ],
+    [
+      "Contact",
+      "Initialize with free displacement when feasible, otherwise the bore axis. Solve with augmented stiffness, project into each clearance disk and update the scaled multiplier 180 times."
+    ],
+    [
+      "Residuals",
+      "Maximum displacement mismatch × 12 gives inches. Maximum projected update × contact scale × 1000 gives lbf. Multiplier norm × contact scale × 1000 gives reaction."
+    ],
+    [
+      "Mesh checks",
+      "B7/B8 limit gap and force. E7/H7 limit coarse–fine profile and direction discrepancies. H8 limits bit support difference. E8 limits stiffness pivots."
+    ],
+    [
+      "Profiles",
+      "Hermite interpolation at 0.1 ft intervals. Compare the two centerlines at 2,001 stations. Include nodal and sampled wall clearance."
+    ],
+    [
+      "Arc",
+      "Use the last two fine slopes to estimate curvature. Integrate the bit tangent over H6. Project into the bore-normal frame and convert feet to inches."
+    ],
+    [
+      "DAT geometry",
+      "DAT Rose B5:C7 set surface stations and diameters. B8 sets side. Project three offsets normal to the deformed centerline into the toolface plane."
+    ],
+    [
+      "Signed circle fit",
+      "For successive chords u and v, curvature = 2 cross(u,v) / (|u| |v| |u+v|). Convert radians/ft to degrees/100 ft. Reject reversed or degenerate chords."
+    ],
+    [
+      "Directional signs",
+      "DLS is absolute curvature. Signed build = signed DLS × cos(toolface). Right turn = signed DLS × sin(toolface). Angle includes the base toolface."
+    ],
+    [
+      "Polar rendering",
+      "DAT Polar Data C4:E363 use (1 − cos(πt))/2 between neighboring radii. The eight 45° cases are solved. The other 352 radii per load are display interpolation."
+    ],
+    [
+      "Limitations",
+      "The gauge is synthetic. Selected surfaces need not touch the wall. This is geometric curvature only. No formation response, frictional impact or dynamic calibration."
+    ],
+    [
+      "Reference scope",
+      "Per case compare 29 fields plus 5 per element on 29 coarse and 53 fine elements. 439 × 24 = 10,536 scalar checks. Tolerance 1E−6 in each field’s units."
+    ],
+    [
+      "Case fields",
+      "B4, B5, B6:C9, DAT D:F, then B:E at 50, 100, 150 and 200 ft. Each mesh adds X/Y displacement, slope and reaction at each free node."
+    ],
+    [
+      "Source boundary",
+      "Excel supplies mesh geometry and the sampled bore. Rust reassembles the beam, contact and DAT. Shared geometry is outside independent numerical verification."
+    ],
+    [
+      "Change control",
+      "Re-export after edits. Never substitute a previous result for a failed run. Preserve the original XLSX. Retain the last accepted comparison with its run identity."
+    ],
+    [
+      "Scope",
+      "v12 shadow verification covers the 200 ft static sweep only. Legacy vibration, modal, short assembly and component calculations remain in place."
+    ],
+    [
+      "05    /    Worksheet inventory    •    original v11.1 sheets and baseline used ranges"
+    ],
+    [
+      "Source worksheet",
+      "Used range",
+      "Visibility",
+      "Function"
+    ],
+    [
+      "BHA Setup",
+      "A2:K57",
+      "Visible",
+      "Short assembly controls and projected sections"
+    ],
+    [
+      "BHA Listing",
+      "A1:AB87",
+      "Visible",
+      "Component and section definitions"
+    ],
+    [
+      "Materials",
+      "A2:H18",
+      "Visible",
+      "Elastic and material properties"
+    ],
+    [
+      "Vibration",
+      "A2:O41",
+      "Visible",
+      "Frequency response display"
+    ],
+    [
+      "Survey",
+      "A1:O7",
+      "Visible",
+      "Short assembly survey geometry"
+    ],
+    [
+      "IntervalDataWithBitPos",
+      "A1:AD48",
+      "Visible",
+      "Interval and bit positions"
+    ],
+    [
+      "BHA Component Library",
+      "G19:X64",
+      "Visible",
+      "Component lookup records"
+    ],
+    [
+      "Projection",
+      "A1:DC641",
+      "Visible",
+      "Legacy displacement and geometry projections"
+    ],
+    [
+      "Beam",
+      "A1:AQ82",
+      "Visible",
+      "Legacy beam element properties"
+    ],
+    [
+      "Solve",
+      "A2:HZ322",
+      "Visible",
+      "Legacy equilibrium calculations"
+    ],
+    [
+      "WOB Tendency",
+      "A2:BD361",
+      "Visible",
+      "Legacy load sensitivity and endpoint comparison"
+    ],
+    [
+      "Beam Low",
+      "A1:AQ82",
+      "Hidden",
+      "Legacy beam element properties"
+    ],
+    [
+      "Solve Low",
+      "A2:HZ322",
+      "Hidden",
+      "Legacy equilibrium calculations"
+    ],
+    [
+      "Projection Low",
+      "A1:CF641",
+      "Hidden",
+      "Legacy displacement and geometry projections"
+    ],
+    [
+      "Beam High",
+      "A1:AQ82",
+      "Hidden",
+      "Legacy beam element properties"
+    ],
+    [
+      "Solve High",
+      "A2:HZ322",
+      "Hidden",
+      "Legacy equilibrium calculations"
+    ],
+    [
+      "Projection High",
+      "A1:CF641",
+      "Hidden",
+      "Legacy displacement and geometry projections"
+    ],
+    [
+      "Vib Calc",
+      "A1:CF146",
+      "Hidden",
+      "Vibration calculation support"
+    ],
+    [
+      "Toolface Sweep",
+      "A1:I17",
+      "Visible",
+      "Eight rotations and arc envelope"
+    ],
+    [
+      "200 ft BHA",
+      "A1:L22",
+      "Visible",
+      "Assembly properties, load and solution controls"
+    ],
+    [
+      "Long Survey",
+      "A1:O8",
+      "Visible",
+      "Clamp-local survey and minimum-curvature geometry"
+    ],
+    [
+      "TF 000",
+      "A1:AS2011",
+      "Visible",
+      "Case checks B3:C9, profiles A11:AS2011 and projected arc"
+    ],
+    [
+      "TF 045",
+      "A1:AS2011",
+      "Visible",
+      "Case checks B3:C9, profiles A11:AS2011 and projected arc"
+    ],
+    [
+      "TF 090",
+      "A1:AS2011",
+      "Visible",
+      "Case checks B3:C9, profiles A11:AS2011 and projected arc"
+    ],
+    [
+      "TF 135",
+      "A1:AS2011",
+      "Visible",
+      "Case checks B3:C9, profiles A11:AS2011 and projected arc"
+    ],
+    [
+      "TF 180",
+      "A1:AS2011",
+      "Visible",
+      "Case checks B3:C9, profiles A11:AS2011 and projected arc"
+    ],
+    [
+      "TF 225",
+      "A1:AS2011",
+      "Visible",
+      "Case checks B3:C9, profiles A11:AS2011 and projected arc"
+    ],
+    [
+      "TF 270",
+      "A1:AS2011",
+      "Visible",
+      "Case checks B3:C9, profiles A11:AS2011 and projected arc"
+    ],
+    [
+      "TF 315",
+      "A1:AS2011",
+      "Visible",
+      "Case checks B3:C9, profiles A11:AS2011 and projected arc"
+    ],
+    [
+      "Sweep Geometry",
+      "A1:AB2011",
+      "Hidden",
+      "Shared interpolation weights, bore samples and basis vectors"
+    ],
+    [
+      "Sweep Paths",
+      "A1:T76",
+      "Hidden",
+      "Projected toolface arc coordinates"
+    ],
+    [
+      "Long Coarse Grid",
+      "A1:AB191",
+      "Hidden",
+      "Mesh geometry, stiffness bands, pivots and bore centers"
+    ],
+    [
+      "Sweep Coarse Lin",
+      "A1:EC357",
+      "Hidden",
+      "Linear responses and rotated load vectors"
+    ],
+    [
+      "Sweep Coarse Iter",
+      "A3:BT10082",
+      "Hidden",
+      "180 contact projections and multiplier updates"
+    ],
+    [
+      "Sweep Coarse Pos",
+      "A3:AV114",
+      "Hidden",
+      "Nodal solutions, residuals, support and gap"
+    ],
+    [
+      "Long Fine Grid",
+      "A1:AB191",
+      "Hidden",
+      "Mesh geometry, stiffness bands, pivots and bore centers"
+    ],
+    [
+      "Sweep Fine Lin",
+      "A1:EC357",
+      "Hidden",
+      "Linear responses and rotated load vectors"
+    ],
+    [
+      "Sweep Fine Iter",
+      "A3:BT10082",
+      "Hidden",
+      "180 contact projections and multiplier updates"
+    ],
+    [
+      "Sweep Fine Pos",
+      "A3:AV114",
+      "Hidden",
+      "Nodal solutions, residuals, support and gap"
+    ],
+    [
+      "WOB A Sweep",
+      "A1:I17",
+      "Visible",
+      "Eight rotations and arc envelope"
+    ],
+    [
+      "A 200 ft BHA",
+      "A1:L20",
+      "Hidden",
+      "Assembly properties, load and solution controls"
+    ],
+    [
+      "A TF 000",
+      "A1:AS2011",
+      "Visible",
+      "Case checks B3:C9, profiles A11:AS2011 and projected arc"
+    ],
+    [
+      "A TF 045",
+      "A1:AS2011",
+      "Visible",
+      "Case checks B3:C9, profiles A11:AS2011 and projected arc"
+    ],
+    [
+      "A TF 090",
+      "A1:AS2011",
+      "Visible",
+      "Case checks B3:C9, profiles A11:AS2011 and projected arc"
+    ],
+    [
+      "A TF 135",
+      "A1:AS2011",
+      "Visible",
+      "Case checks B3:C9, profiles A11:AS2011 and projected arc"
+    ],
+    [
+      "A TF 180",
+      "A1:AS2011",
+      "Visible",
+      "Case checks B3:C9, profiles A11:AS2011 and projected arc"
+    ],
+    [
+      "A TF 225",
+      "A1:AS2011",
+      "Visible",
+      "Case checks B3:C9, profiles A11:AS2011 and projected arc"
+    ],
+    [
+      "A TF 270",
+      "A1:AS2011",
+      "Visible",
+      "Case checks B3:C9, profiles A11:AS2011 and projected arc"
+    ],
+    [
+      "A TF 315",
+      "A1:AS2011",
+      "Visible",
+      "Case checks B3:C9, profiles A11:AS2011 and projected arc"
+    ],
+    [
+      "A Sweep Paths",
+      "A1:T76",
+      "Hidden",
+      "Projected toolface arc coordinates"
+    ],
+    [
+      "A Long Coarse Grid",
+      "A1:AB191",
+      "Hidden",
+      "Mesh geometry, stiffness bands, pivots and bore centers"
+    ],
+    [
+      "A Sweep Coarse Lin",
+      "A1:EC357",
+      "Hidden",
+      "Linear responses and rotated load vectors"
+    ],
+    [
+      "A Sweep Coarse Iter",
+      "A3:BT10082",
+      "Hidden",
+      "180 contact projections and multiplier updates"
+    ],
+    [
+      "A Sweep Coarse Pos",
+      "A3:AV114",
+      "Hidden",
+      "Nodal solutions, residuals, support and gap"
+    ],
+    [
+      "A Long Fine Grid",
+      "A1:AB191",
+      "Hidden",
+      "Mesh geometry, stiffness bands, pivots and bore centers"
+    ],
+    [
+      "A Sweep Fine Lin",
+      "A1:EC357",
+      "Hidden",
+      "Linear responses and rotated load vectors"
+    ],
+    [
+      "A Sweep Fine Iter",
+      "A3:BT10082",
+      "Hidden",
+      "180 contact projections and multiplier updates"
+    ],
+    [
+      "A Sweep Fine Pos",
+      "A3:AV114",
+      "Hidden",
+      "Nodal solutions, residuals, support and gap"
+    ],
+    [
+      "WOB C Sweep",
+      "A1:I17",
+      "Visible",
+      "Eight rotations and arc envelope"
+    ],
+    [
+      "C 200 ft BHA",
+      "A1:L20",
+      "Hidden",
+      "Assembly properties, load and solution controls"
+    ],
+    [
+      "C TF 000",
+      "A1:AS2011",
+      "Visible",
+      "Case checks B3:C9, profiles A11:AS2011 and projected arc"
+    ],
+    [
+      "C TF 045",
+      "A1:AS2011",
+      "Visible",
+      "Case checks B3:C9, profiles A11:AS2011 and projected arc"
+    ],
+    [
+      "C TF 090",
+      "A1:AS2011",
+      "Visible",
+      "Case checks B3:C9, profiles A11:AS2011 and projected arc"
+    ],
+    [
+      "C TF 135",
+      "A1:AS2011",
+      "Visible",
+      "Case checks B3:C9, profiles A11:AS2011 and projected arc"
+    ],
+    [
+      "C TF 180",
+      "A1:AS2011",
+      "Visible",
+      "Case checks B3:C9, profiles A11:AS2011 and projected arc"
+    ],
+    [
+      "C TF 225",
+      "A1:AS2011",
+      "Visible",
+      "Case checks B3:C9, profiles A11:AS2011 and projected arc"
+    ],
+    [
+      "C TF 270",
+      "A1:AS2011",
+      "Visible",
+      "Case checks B3:C9, profiles A11:AS2011 and projected arc"
+    ],
+    [
+      "C TF 315",
+      "A1:AS2011",
+      "Visible",
+      "Case checks B3:C9, profiles A11:AS2011 and projected arc"
+    ],
+    [
+      "C Sweep Paths",
+      "A1:T76",
+      "Hidden",
+      "Projected toolface arc coordinates"
+    ],
+    [
+      "C Long Coarse Grid",
+      "A1:AB191",
+      "Hidden",
+      "Mesh geometry, stiffness bands, pivots and bore centers"
+    ],
+    [
+      "C Sweep Coarse Lin",
+      "A1:EC357",
+      "Hidden",
+      "Linear responses and rotated load vectors"
+    ],
+    [
+      "C Sweep Coarse Iter",
+      "A3:BT10082",
+      "Hidden",
+      "180 contact projections and multiplier updates"
+    ],
+    [
+      "C Sweep Coarse Pos",
+      "A3:AV114",
+      "Hidden",
+      "Nodal solutions, residuals, support and gap"
+    ],
+    [
+      "C Long Fine Grid",
+      "A1:AB191",
+      "Hidden",
+      "Mesh geometry, stiffness bands, pivots and bore centers"
+    ],
+    [
+      "C Sweep Fine Lin",
+      "A1:EC357",
+      "Hidden",
+      "Linear responses and rotated load vectors"
+    ],
+    [
+      "C Sweep Fine Iter",
+      "A3:BT10082",
+      "Hidden",
+      "180 contact projections and multiplier updates"
+    ],
+    [
+      "C Sweep Fine Pos",
+      "A3:AV114",
+      "Hidden",
+      "Nodal solutions, residuals, support and gap"
+    ],
+    [
+      "WOB Sweep",
+      "A1:AC42",
+      "Visible",
+      "Three loads, case status and projected arc envelopes"
+    ],
+    [
+      "DAT Geometry",
+      "A1:AL75",
+      "Hidden",
+      "Surface offsets and signed three-point curvature"
+    ],
+    [
+      "DAT Polar Data",
+      "A1:P363",
+      "Hidden",
+      "Chart radii and labels by degree"
+    ],
+    [
+      "DAT Rose",
+      "A1:G39",
+      "Visible",
+      "Geometric DAT, build and turn outputs"
+    ],
+    [
+      "06    /    Native chart inventory    •    Excel series order"
+    ],
+    [
+      "Worksheet",
+      "Chart type",
+      "Series",
+      "Title and series"
+    ],
+    [
+      "BHA Setup",
+      "XYScatterLinesNoMarkers",
+      10,
+      "BHA section: X plane   /   Bore walls · Bore wall opposite · BHA centerline · OD + · OD − · ID + · ID − · Bit arc · Adjusted arc · Contact"
+    ],
+    [
+      "BHA Setup",
+      "XYScatterLinesNoMarkers",
+      10,
+      "BHA section: Y plane   /   Bore walls · Bore wall opposite · BHA centerline · OD + · OD − · ID + · ID − · Bit arc · Adjusted arc · Contact"
+    ],
+    [
+      "Vibration",
+      "ColumnClustered",
+      1,
+      "Forced lateral response at the bit   /   Peak amplitude (mil)"
+    ],
+    [
+      "IntervalDataWithBitPos",
+      "XYScatterLinesNoMarkers",
+      6,
+      "Chart 2   /   Unnamed 1 · Unnamed 2 · Unnamed 3 · Unnamed 4 · Series5 · Series6"
+    ],
+    [
+      "WOB Tendency",
+      "RadarMarkers",
+      3,
+      "WOB sweep: arc endpoints   /   Low WOB · Slider WOB · High WOB"
+    ],
+    [
+      "Toolface Sweep",
+      "XYScatterLinesNoMarkers",
+      10,
+      "Drill-ahead arcs by toolface   /   +0° · +45° · +90° · +135° · +180° · +225° · +270° · +315° · Reference ring · Endpoint envelope"
+    ],
+    [
+      "TF 000",
+      "XYScatterLinesNoMarkers",
+      7,
+      "Deformed BHA: high side (0.1 ft stations)   /   Bore wall + · Bore wall - · BHA OD + · BHA OD - · BHA ID + · BHA ID - · BHA centerline"
+    ],
+    [
+      "TF 000",
+      "XYScatterLinesNoMarkers",
+      7,
+      "Deformed BHA: right side (0.1 ft stations)   /   Bore wall + · Bore wall - · BHA OD + · BHA OD - · BHA ID + · BHA ID - · BHA centerline"
+    ],
+    [
+      "TF 045",
+      "XYScatterLinesNoMarkers",
+      7,
+      "Deformed BHA: high side (0.1 ft stations)   /   Bore wall + · Bore wall - · BHA OD + · BHA OD - · BHA ID + · BHA ID - · BHA centerline"
+    ],
+    [
+      "TF 045",
+      "XYScatterLinesNoMarkers",
+      7,
+      "Deformed BHA: right side (0.1 ft stations)   /   Bore wall + · Bore wall - · BHA OD + · BHA OD - · BHA ID + · BHA ID - · BHA centerline"
+    ],
+    [
+      "TF 090",
+      "XYScatterLinesNoMarkers",
+      7,
+      "Deformed BHA: high side (0.1 ft stations)   /   Bore wall + · Bore wall - · BHA OD + · BHA OD - · BHA ID + · BHA ID - · BHA centerline"
+    ],
+    [
+      "TF 090",
+      "XYScatterLinesNoMarkers",
+      7,
+      "Deformed BHA: right side (0.1 ft stations)   /   Bore wall + · Bore wall - · BHA OD + · BHA OD - · BHA ID + · BHA ID - · BHA centerline"
+    ],
+    [
+      "TF 135",
+      "XYScatterLinesNoMarkers",
+      7,
+      "Deformed BHA: high side (0.1 ft stations)   /   Bore wall + · Bore wall - · BHA OD + · BHA OD - · BHA ID + · BHA ID - · BHA centerline"
+    ],
+    [
+      "TF 135",
+      "XYScatterLinesNoMarkers",
+      7,
+      "Deformed BHA: right side (0.1 ft stations)   /   Bore wall + · Bore wall - · BHA OD + · BHA OD - · BHA ID + · BHA ID - · BHA centerline"
+    ],
+    [
+      "TF 180",
+      "XYScatterLinesNoMarkers",
+      7,
+      "Deformed BHA: high side (0.1 ft stations)   /   Bore wall + · Bore wall - · BHA OD + · BHA OD - · BHA ID + · BHA ID - · BHA centerline"
+    ],
+    [
+      "TF 180",
+      "XYScatterLinesNoMarkers",
+      7,
+      "Deformed BHA: right side (0.1 ft stations)   /   Bore wall + · Bore wall - · BHA OD + · BHA OD - · BHA ID + · BHA ID - · BHA centerline"
+    ],
+    [
+      "TF 225",
+      "XYScatterLinesNoMarkers",
+      7,
+      "Deformed BHA: high side (0.1 ft stations)   /   Bore wall + · Bore wall - · BHA OD + · BHA OD - · BHA ID + · BHA ID - · BHA centerline"
+    ],
+    [
+      "TF 225",
+      "XYScatterLinesNoMarkers",
+      7,
+      "Deformed BHA: right side (0.1 ft stations)   /   Bore wall + · Bore wall - · BHA OD + · BHA OD - · BHA ID + · BHA ID - · BHA centerline"
+    ],
+    [
+      "TF 270",
+      "XYScatterLinesNoMarkers",
+      7,
+      "Deformed BHA: high side (0.1 ft stations)   /   Bore wall + · Bore wall - · BHA OD + · BHA OD - · BHA ID + · BHA ID - · BHA centerline"
+    ],
+    [
+      "TF 270",
+      "XYScatterLinesNoMarkers",
+      7,
+      "Deformed BHA: right side (0.1 ft stations)   /   Bore wall + · Bore wall - · BHA OD + · BHA OD - · BHA ID + · BHA ID - · BHA centerline"
+    ],
+    [
+      "TF 315",
+      "XYScatterLinesNoMarkers",
+      7,
+      "Deformed BHA: high side (0.1 ft stations)   /   Bore wall + · Bore wall - · BHA OD + · BHA OD - · BHA ID + · BHA ID - · BHA centerline"
+    ],
+    [
+      "TF 315",
+      "XYScatterLinesNoMarkers",
+      7,
+      "Deformed BHA: right side (0.1 ft stations)   /   Bore wall + · Bore wall - · BHA OD + · BHA OD - · BHA ID + · BHA ID - · BHA centerline"
+    ],
+    [
+      "WOB A Sweep",
+      "XYScatterLinesNoMarkers",
+      10,
+      "WOB A drill-ahead arcs   /   +0° · +45° · +90° · +135° · +180° · +225° · +270° · +315° · Reference ring · Endpoint envelope"
+    ],
+    [
+      "A TF 000",
+      "XYScatterLinesNoMarkers",
+      7,
+      "Deformed BHA: high side (0.1 ft stations)   /   Bore wall + · Bore wall - · BHA OD + · BHA OD - · BHA ID + · BHA ID - · BHA centerline"
+    ],
+    [
+      "A TF 000",
+      "XYScatterLinesNoMarkers",
+      7,
+      "Deformed BHA: right side (0.1 ft stations)   /   Bore wall + · Bore wall - · BHA OD + · BHA OD - · BHA ID + · BHA ID - · BHA centerline"
+    ],
+    [
+      "A TF 045",
+      "XYScatterLinesNoMarkers",
+      7,
+      "Deformed BHA: high side (0.1 ft stations)   /   Bore wall + · Bore wall - · BHA OD + · BHA OD - · BHA ID + · BHA ID - · BHA centerline"
+    ],
+    [
+      "A TF 045",
+      "XYScatterLinesNoMarkers",
+      7,
+      "Deformed BHA: right side (0.1 ft stations)   /   Bore wall + · Bore wall - · BHA OD + · BHA OD - · BHA ID + · BHA ID - · BHA centerline"
+    ],
+    [
+      "A TF 090",
+      "XYScatterLinesNoMarkers",
+      7,
+      "Deformed BHA: high side (0.1 ft stations)   /   Bore wall + · Bore wall - · BHA OD + · BHA OD - · BHA ID + · BHA ID - · BHA centerline"
+    ],
+    [
+      "A TF 090",
+      "XYScatterLinesNoMarkers",
+      7,
+      "Deformed BHA: right side (0.1 ft stations)   /   Bore wall + · Bore wall - · BHA OD + · BHA OD - · BHA ID + · BHA ID - · BHA centerline"
+    ],
+    [
+      "A TF 135",
+      "XYScatterLinesNoMarkers",
+      7,
+      "Deformed BHA: high side (0.1 ft stations)   /   Bore wall + · Bore wall - · BHA OD + · BHA OD - · BHA ID + · BHA ID - · BHA centerline"
+    ],
+    [
+      "A TF 135",
+      "XYScatterLinesNoMarkers",
+      7,
+      "Deformed BHA: right side (0.1 ft stations)   /   Bore wall + · Bore wall - · BHA OD + · BHA OD - · BHA ID + · BHA ID - · BHA centerline"
+    ],
+    [
+      "A TF 180",
+      "XYScatterLinesNoMarkers",
+      7,
+      "Deformed BHA: high side (0.1 ft stations)   /   Bore wall + · Bore wall - · BHA OD + · BHA OD - · BHA ID + · BHA ID - · BHA centerline"
+    ],
+    [
+      "A TF 180",
+      "XYScatterLinesNoMarkers",
+      7,
+      "Deformed BHA: right side (0.1 ft stations)   /   Bore wall + · Bore wall - · BHA OD + · BHA OD - · BHA ID + · BHA ID - · BHA centerline"
+    ],
+    [
+      "A TF 225",
+      "XYScatterLinesNoMarkers",
+      7,
+      "Deformed BHA: high side (0.1 ft stations)   /   Bore wall + · Bore wall - · BHA OD + · BHA OD - · BHA ID + · BHA ID - · BHA centerline"
+    ],
+    [
+      "A TF 225",
+      "XYScatterLinesNoMarkers",
+      7,
+      "Deformed BHA: right side (0.1 ft stations)   /   Bore wall + · Bore wall - · BHA OD + · BHA OD - · BHA ID + · BHA ID - · BHA centerline"
+    ],
+    [
+      "A TF 270",
+      "XYScatterLinesNoMarkers",
+      7,
+      "Deformed BHA: high side (0.1 ft stations)   /   Bore wall + · Bore wall - · BHA OD + · BHA OD - · BHA ID + · BHA ID - · BHA centerline"
+    ],
+    [
+      "A TF 270",
+      "XYScatterLinesNoMarkers",
+      7,
+      "Deformed BHA: right side (0.1 ft stations)   /   Bore wall + · Bore wall - · BHA OD + · BHA OD - · BHA ID + · BHA ID - · BHA centerline"
+    ],
+    [
+      "A TF 315",
+      "XYScatterLinesNoMarkers",
+      7,
+      "Deformed BHA: high side (0.1 ft stations)   /   Bore wall + · Bore wall - · BHA OD + · BHA OD - · BHA ID + · BHA ID - · BHA centerline"
+    ],
+    [
+      "A TF 315",
+      "XYScatterLinesNoMarkers",
+      7,
+      "Deformed BHA: right side (0.1 ft stations)   /   Bore wall + · Bore wall - · BHA OD + · BHA OD - · BHA ID + · BHA ID - · BHA centerline"
+    ],
+    [
+      "WOB C Sweep",
+      "XYScatterLinesNoMarkers",
+      10,
+      "WOB C drill-ahead arcs   /   +0° · +45° · +90° · +135° · +180° · +225° · +270° · +315° · Reference ring · Endpoint envelope"
+    ],
+    [
+      "C TF 000",
+      "XYScatterLinesNoMarkers",
+      7,
+      "Deformed BHA: high side (0.1 ft stations)   /   Bore wall + · Bore wall - · BHA OD + · BHA OD - · BHA ID + · BHA ID - · BHA centerline"
+    ],
+    [
+      "C TF 000",
+      "XYScatterLinesNoMarkers",
+      7,
+      "Deformed BHA: right side (0.1 ft stations)   /   Bore wall + · Bore wall - · BHA OD + · BHA OD - · BHA ID + · BHA ID - · BHA centerline"
+    ],
+    [
+      "C TF 045",
+      "XYScatterLinesNoMarkers",
+      7,
+      "Deformed BHA: high side (0.1 ft stations)   /   Bore wall + · Bore wall - · BHA OD + · BHA OD - · BHA ID + · BHA ID - · BHA centerline"
+    ],
+    [
+      "C TF 045",
+      "XYScatterLinesNoMarkers",
+      7,
+      "Deformed BHA: right side (0.1 ft stations)   /   Bore wall + · Bore wall - · BHA OD + · BHA OD - · BHA ID + · BHA ID - · BHA centerline"
+    ],
+    [
+      "C TF 090",
+      "XYScatterLinesNoMarkers",
+      7,
+      "Deformed BHA: high side (0.1 ft stations)   /   Bore wall + · Bore wall - · BHA OD + · BHA OD - · BHA ID + · BHA ID - · BHA centerline"
+    ],
+    [
+      "C TF 090",
+      "XYScatterLinesNoMarkers",
+      7,
+      "Deformed BHA: right side (0.1 ft stations)   /   Bore wall + · Bore wall - · BHA OD + · BHA OD - · BHA ID + · BHA ID - · BHA centerline"
+    ],
+    [
+      "C TF 135",
+      "XYScatterLinesNoMarkers",
+      7,
+      "Deformed BHA: high side (0.1 ft stations)   /   Bore wall + · Bore wall - · BHA OD + · BHA OD - · BHA ID + · BHA ID - · BHA centerline"
+    ],
+    [
+      "C TF 135",
+      "XYScatterLinesNoMarkers",
+      7,
+      "Deformed BHA: right side (0.1 ft stations)   /   Bore wall + · Bore wall - · BHA OD + · BHA OD - · BHA ID + · BHA ID - · BHA centerline"
+    ],
+    [
+      "C TF 180",
+      "XYScatterLinesNoMarkers",
+      7,
+      "Deformed BHA: high side (0.1 ft stations)   /   Bore wall + · Bore wall - · BHA OD + · BHA OD - · BHA ID + · BHA ID - · BHA centerline"
+    ],
+    [
+      "C TF 180",
+      "XYScatterLinesNoMarkers",
+      7,
+      "Deformed BHA: right side (0.1 ft stations)   /   Bore wall + · Bore wall - · BHA OD + · BHA OD - · BHA ID + · BHA ID - · BHA centerline"
+    ],
+    [
+      "C TF 225",
+      "XYScatterLinesNoMarkers",
+      7,
+      "Deformed BHA: high side (0.1 ft stations)   /   Bore wall + · Bore wall - · BHA OD + · BHA OD - · BHA ID + · BHA ID - · BHA centerline"
+    ],
+    [
+      "C TF 225",
+      "XYScatterLinesNoMarkers",
+      7,
+      "Deformed BHA: right side (0.1 ft stations)   /   Bore wall + · Bore wall - · BHA OD + · BHA OD - · BHA ID + · BHA ID - · BHA centerline"
+    ],
+    [
+      "C TF 270",
+      "XYScatterLinesNoMarkers",
+      7,
+      "Deformed BHA: high side (0.1 ft stations)   /   Bore wall + · Bore wall - · BHA OD + · BHA OD - · BHA ID + · BHA ID - · BHA centerline"
+    ],
+    [
+      "C TF 270",
+      "XYScatterLinesNoMarkers",
+      7,
+      "Deformed BHA: right side (0.1 ft stations)   /   Bore wall + · Bore wall - · BHA OD + · BHA OD - · BHA ID + · BHA ID - · BHA centerline"
+    ],
+    [
+      "C TF 315",
+      "XYScatterLinesNoMarkers",
+      7,
+      "Deformed BHA: high side (0.1 ft stations)   /   Bore wall + · Bore wall - · BHA OD + · BHA OD - · BHA ID + · BHA ID - · BHA centerline"
+    ],
+    [
+      "C TF 315",
+      "XYScatterLinesNoMarkers",
+      7,
+      "Deformed BHA: right side (0.1 ft stations)   /   Bore wall + · Bore wall - · BHA OD + · BHA OD - · BHA ID + · BHA ID - · BHA centerline"
+    ],
+    [
+      "WOB Sweep",
+      "XYScatterLinesNoMarkers",
+      3,
+      "Drill-ahead endpoint envelopes by WOB   /   WOB A · WOB B · WOB C"
+    ],
+    [
+      "DAT Rose",
+      "Radar",
+      3,
+      "Drill-ahead tendency (°/100 ft)   /   WOB A · WOB B · WOB C"
+    ]
+  ],
+  "bands": [
+    1,
+    2,
+    8,
+    34,
+    60,
+    86,
+    107,
+    190
+  ],
+  "titles": [
+    9,
+    35,
+    61,
+    108,
+    191
+  ],
+  "links": [
+    [
+      10,
+      "A TF 000"
+    ],
+    [
+      11,
+      "A TF 045"
+    ],
+    [
+      12,
+      "A TF 090"
+    ],
+    [
+      13,
+      "A TF 135"
+    ],
+    [
+      14,
+      "A TF 180"
+    ],
+    [
+      15,
+      "A TF 225"
+    ],
+    [
+      16,
+      "A TF 270"
+    ],
+    [
+      17,
+      "A TF 315"
+    ],
+    [
+      18,
+      "TF 000"
+    ],
+    [
+      19,
+      "TF 045"
+    ],
+    [
+      20,
+      "TF 090"
+    ],
+    [
+      21,
+      "TF 135"
+    ],
+    [
+      22,
+      "TF 180"
+    ],
+    [
+      23,
+      "TF 225"
+    ],
+    [
+      24,
+      "TF 270"
+    ],
+    [
+      25,
+      "TF 315"
+    ],
+    [
+      26,
+      "C TF 000"
+    ],
+    [
+      27,
+      "C TF 045"
+    ],
+    [
+      28,
+      "C TF 090"
+    ],
+    [
+      29,
+      "C TF 135"
+    ],
+    [
+      30,
+      "C TF 180"
+    ],
+    [
+      31,
+      "C TF 225"
+    ],
+    [
+      32,
+      "C TF 270"
+    ],
+    [
+      33,
+      "C TF 315"
+    ],
+    [
+      109,
+      "BHA Setup"
+    ],
+    [
+      110,
+      "BHA Listing"
+    ],
+    [
+      111,
+      "Materials"
+    ],
+    [
+      112,
+      "Vibration"
+    ],
+    [
+      113,
+      "Survey"
+    ],
+    [
+      114,
+      "IntervalDataWithBitPos"
+    ],
+    [
+      115,
+      "BHA Component Library"
+    ],
+    [
+      116,
+      "Projection"
+    ],
+    [
+      117,
+      "Beam"
+    ],
+    [
+      118,
+      "Solve"
+    ],
+    [
+      119,
+      "WOB Tendency"
+    ],
+    [
+      127,
+      "Toolface Sweep"
+    ],
+    [
+      128,
+      "200 ft BHA"
+    ],
+    [
+      129,
+      "Long Survey"
+    ],
+    [
+      130,
+      "TF 000"
+    ],
+    [
+      131,
+      "TF 045"
+    ],
+    [
+      132,
+      "TF 090"
+    ],
+    [
+      133,
+      "TF 135"
+    ],
+    [
+      134,
+      "TF 180"
+    ],
+    [
+      135,
+      "TF 225"
+    ],
+    [
+      136,
+      "TF 270"
+    ],
+    [
+      137,
+      "TF 315"
+    ],
+    [
+      148,
+      "WOB A Sweep"
+    ],
+    [
+      150,
+      "A TF 000"
+    ],
+    [
+      151,
+      "A TF 045"
+    ],
+    [
+      152,
+      "A TF 090"
+    ],
+    [
+      153,
+      "A TF 135"
+    ],
+    [
+      154,
+      "A TF 180"
+    ],
+    [
+      155,
+      "A TF 225"
+    ],
+    [
+      156,
+      "A TF 270"
+    ],
+    [
+      157,
+      "A TF 315"
+    ],
+    [
+      167,
+      "WOB C Sweep"
+    ],
+    [
+      169,
+      "C TF 000"
+    ],
+    [
+      170,
+      "C TF 045"
+    ],
+    [
+      171,
+      "C TF 090"
+    ],
+    [
+      172,
+      "C TF 135"
+    ],
+    [
+      173,
+      "C TF 180"
+    ],
+    [
+      174,
+      "C TF 225"
+    ],
+    [
+      175,
+      "C TF 270"
+    ],
+    [
+      176,
+      "C TF 315"
+    ],
+    [
+      186,
+      "WOB Sweep"
+    ],
+    [
+      189,
+      "DAT Rose"
+    ]
+  ]
+}

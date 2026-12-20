@@ -56,6 +56,17 @@ jobs:
         with:
           toolchain: 1.98.0
           components: clippy,rustfmt
+      - name: Validate bridge installer syntax and case mapping
+        run: |
+          $errors = $null
+          $tokens = $null
+          $null = [System.Management.Automation.Language.Parser]::ParseFile((Resolve-Path '../v12/Install-Shadow.ps1').Path,[ref]$tokens,[ref]$errors)
+          if ($errors.Count) { throw ($errors | Out-String) }
+          $doc = Get-Content ../v12/SweepCodex.json -Raw | ConvertFrom-Json -AsHashtable
+          if ($doc.rows.Count -ne 249 -or $doc.rows[61][0] -ne 'A TF 000' -or $doc.rows[84][0] -ne 'C TF 315') { throw 'Codex case range mismatch' }
+          foreach ($i in 0..23) {
+            if ($doc.rows[9+$i][0] -ne $doc.rows[61+$i][0]) { throw 'Case order mismatch' }
+          }
       - run: cargo clippy --locked -p wellforge-bha-cli --all-targets
       - run: cargo test --locked --release -p wellforge-bha-cli -p wellforge-bha-static
       - run: cargo build --locked --release -p wellforge-bha-cli
