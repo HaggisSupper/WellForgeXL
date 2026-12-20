@@ -1,5 +1,7 @@
 //! `WellForge` BHA engine command-line interface.
 
+mod sweep_v12;
+
 use std::{
     fmt::Write as FmtWrite,
     fs,
@@ -29,6 +31,17 @@ struct Cli {
 
 #[derive(Subcommand)]
 enum Command {
+    /// Compare the contact sweep to a separately exported Excel reference.
+    SweepV12 {
+        #[arg(long)]
+        input: PathBuf,
+        #[arg(long)]
+        reference: PathBuf,
+        #[arg(long)]
+        output: PathBuf,
+        #[arg(long)]
+        table: PathBuf,
+    },
     /// Validate a request without running analysis.
     Validate {
         #[arg(long)]
@@ -310,6 +323,9 @@ fn write_result(path: &Path, mut result: BhaAnalysisResult) -> Result<()> {
 
 fn execute() -> Result<()> {
     match Cli::parse().command {
+        Command::SweepV12 { input, reference, output, table } => {
+            sweep_v12::run(&input, &reference, &output, &table)?;
+        }
         Command::Validate { input } => {
             let request = read_request(&input)?;
             println!("{}", hash(&serde_json::to_vec(&request)?));

@@ -1,5 +1,7 @@
 //! Static flexible-beam analysis for BHA Release 1.
 
+pub mod contact_v12;
+
 use nalgebra::DMatrix;
 use thiserror::Error;
 use wellforge_bha_contract::{BhaAnalysisRequest, StaticNodeResult};
